@@ -1,0 +1,19 @@
+torch==2.2.2
+torchvision==0.17.2
+torchaudio==2.2.2
+
+transformers==4.44.2
+datasets==2.21.0
+evaluate==0.4.2
+scikit-learn==1.5.1
+pandas==2.2.2
+numpy==1.26.4
+matplotlib==3.9.2
+tqdm==4.66.4
+
+diffusers==0.30.2
+accelerate==0.33.0
+safetensors==0.4.4
+Pillow==10.3.0
+
+xformers==0.0.27.post2   # optional (only if GPU supports it)

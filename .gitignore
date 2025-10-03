@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Outputs
+storyboard_outputs/
+saved_model/
+results/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
